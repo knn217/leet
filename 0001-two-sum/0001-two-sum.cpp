@@ -7,7 +7,7 @@ public:
         for (int i = 0; i < nums.size(); i ++) {
             auto it = map.find(target - nums[i]);
             if (it != map.end()) {
-                return vector<int>{ it->second, i};
+                return { it->second, i};
             }
             map.insert({nums[i], i});
         }
