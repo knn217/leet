@@ -11,6 +11,6 @@ public:
             }
             map.insert({nums[i], i});
         }
-        return vector<int>{ 0};
+        return {};
     }
 };
